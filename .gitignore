@@ -1,0 +1,9 @@
+# Datos
+datos/
+agente/agente.conf
+agente/estado/
+
+# Nix
+result
+result-*
+.direnv/
